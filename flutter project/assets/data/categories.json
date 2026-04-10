@@ -1,0 +1,38 @@
+[
+  {
+    "id": "work",
+    "label": "Travail",
+    "icon": "work",
+    "color": "#2196F3"
+  },
+  {
+    "id": "personal",
+    "label": "Personnel",
+    "icon": "person",
+    "color": "#4CAF50"
+  },
+  {
+    "id": "shopping",
+    "label": "Courses",
+    "icon": "shopping_cart",
+    "color": "#FF9800"
+  },
+  {
+    "id": "health",
+    "label": "Santé",
+    "icon": "favorite",
+    "color": "#E91E63"
+  },
+  {
+    "id": "study",
+    "label": "Études",
+    "icon": "school",
+    "color": "#9C27B0"
+  },
+  {
+    "id": "other",
+    "label": "Autre",
+    "icon": "folder",
+    "color": "#607D8B"
+  }
+]
